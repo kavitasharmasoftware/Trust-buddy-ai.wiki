@@ -15,4 +15,4 @@ URL Scanner: Assesses domain credibility with risk levels (Trusted, Questionable
 Technologies: Python (Streamlit, NumPy, PIL), HTML/CSS (cyberpunk-themed UI with Orbitron/Roboto Mono fonts), TikZ (diagrams), and integrations with external fact-checking APIs.
 AI Integration: Leverages custom AI algorithms for text and image processing; optional Google Cloud AI compatibility for scalable deployment (pending hackathon requirements).
 
-Deployment link
+Deployment link: https://trust-buddy.streamlit.app/
